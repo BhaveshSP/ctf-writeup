@@ -1,2 +1,3 @@
 # ctf-writeup
-None for now 
+
+This is repo is only for a ctf challenge write as a proof of work.
